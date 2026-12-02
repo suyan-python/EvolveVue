@@ -1,8 +1,7 @@
-import React from 'react';
+import React from "react";
 import { Link } from "react-router-dom";
 import { FaArrowUp, FaMapMarkerAlt } from "react-icons/fa";
-import
-{
+import {
   FaFacebookF,
   FaInstagram,
   FaLinkedinIn,
@@ -10,27 +9,24 @@ import
 } from "react-icons/fa";
 import Logo from "../assets/logo/hori.png";
 
-function Footer()
-{
+function Footer() {
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
   return (
     <footer className="bg-[#0b0e14] text-white pt-24 pb-12 w-full relative overflow-hidden border-t border-white/10">
-
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-
         {/* --- MAIN GRID --- */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 mb-20">
-
           {/* Column 1: Institutional Identity (4 Cols) */}
           <div className="md:col-span-4 lg:col-span-5">
             <img src={Logo} alt="Evolve Vue" className="w-48 mb-8 opacity-90" />
             <p className="text-gray-500 text-xs md:text-sm leading-relaxed max-w-sm font-medium">
-              Evolve Vue Private Limited is a specialized BPO institution providing high-fidelity clinical documentation and global administrative support.
+              Evolve Vue Private Limited is a specialized BPO institution
+              providing high-fidelity clinical documentation and global
+              administrative support.
             </p>
 
             <div className="mt-8 flex items-center gap-4">
-
               {/* Facebook */}
               <a
                 href="https://www.facebook.com/profile.php?id=61575003911885"
@@ -72,15 +68,16 @@ function Footer()
               >
                 <FaEnvelope size={13} />
               </a>
-
             </div>
           </div>
 
           {/* Column 2: Navigation (2 Cols) */}
           <div className="md:col-span-2 lg:col-span-2">
-            <h4 className="text-[10px] font-black uppercase tracking-[0.4em] text-[#d6b25e] mb-8">Sitemap</h4>
+            <h4 className="text-[10px] font-black uppercase tracking-[0.4em] text-[#d6b25e] mb-8">
+              Sitemap
+            </h4>
             <ul className="space-y-4">
-              {['Services', 'About', 'Team', 'Application'].map((item) => (
+              {["Services", "About", "Team", "Application"].map((item) => (
                 <li key={item}>
                   <Link
                     to={`/${item.toLowerCase()}`}
@@ -96,19 +93,20 @@ function Footer()
 
           {/* Column 3: Global Support (3 Cols) */}
           <div className="md:col-span-3 lg:col-span-2">
-            <h4 className="text-[10px] font-black uppercase tracking-[0.4em] text-[#d6b25e] mb-8">Contact</h4>
+            <h4 className="text-[10px] font-black uppercase tracking-[0.4em] text-[#d6b25e] mb-8">
+              Contact
+            </h4>
             <div className="space-y-6">
-
               {/* Phone */}
               <a
-                href="tel:+9779851174646"
+                href="tel:+9779712039804"
                 className="group block transition-all duration-300"
               >
                 <p className="text-[9px] font-black text-gray-600 uppercase tracking-widest mb-1">
                   Direct Line
                 </p>
                 <p className="text-sm text-gray-400 group-hover:text-[#d6b25e] transition-colors">
-                  +977 9851174646
+                  +977 9712039804
                 </p>
               </a>
 
@@ -136,11 +134,11 @@ function Footer()
                   HQ Location
                 </p>
                 <p className="text-sm text-gray-400 group-hover:text-[#d6b25e] transition-colors leading-snug">
-                  Balkumari–Gwarko,<br />
+                  Balkumari–Gwarko,
+                  <br />
                   Lalitpur, Nepal
                 </p>
               </a>
-
             </div>
           </div>
 
@@ -149,16 +147,23 @@ function Footer()
             <div className="p-8 bg-[#121212] border border-white/5 border-l-2 border-l-[#d6b25e] rounded-sm">
               <div className="flex items-center gap-2 mb-4">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#d6b25e] animate-pulse"></span>
-                <h4 className="text-[10px] font-black uppercase tracking-widest text-white">System Status</h4>
+                <h4 className="text-[10px] font-black uppercase tracking-widest text-white">
+                  System Status
+                </h4>
               </div>
               <p className="text-[11px] text-gray-500 mb-6 leading-relaxed">
-                24/7 Clinical & Clerical operations are active. Global data pipelines are secure.
+                24/7 Clinical & Clerical operations are active. Global data
+                pipelines are secure.
               </p>
               <button
                 onClick={scrollToTop}
                 className="group flex items-center gap-3 text-[10px] font-black text-[#d6b25e] uppercase tracking-[0.2em] hover:text-white transition-colors"
               >
-                Back to <span className="typcn typcn-lock-open-outline"></span> <FaArrowUp size={10} className="group-hover:-translate-y-1 transition-transform" />
+                Back to <span className="typcn typcn-lock-open-outline"></span>{" "}
+                <FaArrowUp
+                  size={10}
+                  className="group-hover:-translate-y-1 transition-transform"
+                />
               </button>
             </div>
           </div>
@@ -177,9 +182,15 @@ function Footer()
           </div>
 
           <div className="flex flex-wrap justify-center gap-8 text-[10px] font-black text-gray-600 tracking-[0.2em] uppercase">
-            <span className="hover:text-[#d6b25e] cursor-pointer transition-colors">Privacy</span>
-            <span className="hover:text-[#d6b25e] cursor-pointer transition-colors">Terms</span>
-            <span className="hover:text-[#d6b25e] cursor-pointer transition-colors">HIPAA Compliance</span>
+            <span className="hover:text-[#d6b25e] cursor-pointer transition-colors">
+              Privacy
+            </span>
+            <span className="hover:text-[#d6b25e] cursor-pointer transition-colors">
+              Terms
+            </span>
+            <span className="hover:text-[#d6b25e] cursor-pointer transition-colors">
+              HIPAA Compliance
+            </span>
           </div>
         </div>
       </div>

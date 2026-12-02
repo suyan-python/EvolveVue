@@ -55,9 +55,9 @@ function Contact() {
                 },
                 {
                   label: "Operational Hotlines",
-                  val: "+977 9817576110, 98288293162",
+                  val: "+9779712039804",
                   icon: FaPhoneAlt,
-                  href: "tel:+9779817576110",
+                  href: "tel:+9779712039804",
                 },
                 {
                   label: "Physical Jurisdiction",
