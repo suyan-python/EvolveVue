@@ -55,6 +55,12 @@ function Contact() {
                 },
                 {
                   label: "Operational Hotlines",
+                  val: "+015924646",
+                  icon: FaPhoneAlt,
+                  href: "tel:+015924646",
+                },
+                {
+                  label: "Operational Hotlines",
                   val: "+9779712039804",
                   icon: FaPhoneAlt,
                   href: "tel:+9779712039804",
